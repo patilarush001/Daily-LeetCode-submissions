@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0119-pascals-triangle-ii) |
+| [0204-count-primes](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0560-subarray-sum-equals-k) |
 ## Hash Table
@@ -57,4 +58,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0056-merge-intervals) |
+## Math
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0204-count-primes) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
