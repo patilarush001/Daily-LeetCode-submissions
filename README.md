@@ -13,11 +13,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0560-subarray-sum-equals-k) |
+| [0645-set-mismatch](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0645-set-mismatch) |
 ## Hash Table
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0560-subarray-sum-equals-k) |
+| [0645-set-mismatch](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0645-set-mismatch) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -35,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0229-majority-element-ii) |
+| [0645-set-mismatch](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0645-set-mismatch) |
 ## Counting
 |  |
 | ------- |
@@ -82,4 +85,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0204-count-primes) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
