@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0645-set-mismatch) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0560-subarray-sum-equals-k) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0229-majority-element-ii) |
 | [0645-set-mismatch](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0645-set-mismatch) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Counting
 |  |
 | ------- |
@@ -89,4 +92,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0645-set-mismatch) |
+## Binary Search
+|  |
+| ------- |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/1838-frequency-of-the-most-frequent-element) |
+## Greedy
+|  |
+| ------- |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/1838-frequency-of-the-most-frequent-element) |
+## Sliding Window
+|  |
+| ------- |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/1838-frequency-of-the-most-frequent-element) |
 <!---LeetCode Topics End-->
