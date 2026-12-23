@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0645-set-mismatch) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -48,10 +49,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0229-majority-element-ii) |
 | [0645-set-mismatch](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0645-set-mismatch) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0229-majority-element-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -68,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0125-valid-palindrome) |
 | [2942-find-words-containing-character](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2942-find-words-containing-character) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
 | ------- |
@@ -110,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
 | ------- |
