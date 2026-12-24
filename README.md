@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0002-add-two-numbers) |
 | [0204-count-primes](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0319-bulb-switcher) |
 ## Enumeration
 |  |
 | ------- |
@@ -164,4 +165,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0493-reverse-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
