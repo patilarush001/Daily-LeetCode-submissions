@@ -69,10 +69,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0125-valid-palindrome) |
+| [0344-reverse-string](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0344-reverse-string) |
 ## String
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0125-valid-palindrome) |
+| [0344-reverse-string](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0344-reverse-string) |
 | [0771-jewels-and-stones](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0771-jewels-and-stones) |
 | [2262-total-appeal-of-a-string](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2262-total-appeal-of-a-string) |
 | [2942-find-words-containing-character](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2942-find-words-containing-character) |
