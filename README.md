@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2262-total-appeal-of-a-string) |
 | [2942-find-words-containing-character](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2942-find-words-containing-character) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/3894-traffic-signal-color) |
 ## Quicksort
 |  |
 | ------- |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0002-add-two-numbers) |
 | [0204-count-primes](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0204-count-primes) |
 | [0319-bulb-switcher](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0319-bulb-switcher) |
+| [3894-traffic-signal-color](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -171,4 +173,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0319-bulb-switcher) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
