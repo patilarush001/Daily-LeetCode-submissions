@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0645-set-mismatch) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [2942-find-words-containing-character](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2942-find-words-containing-character) |
 ## Hash Table
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0645-set-mismatch) |
 | [0771-jewels-and-stones](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0771-jewels-and-stones) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0229-majority-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -78,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0344-reverse-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0771-jewels-and-stones](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0771-jewels-and-stones) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2262-total-appeal-of-a-string) |
 | [2942-find-words-containing-character](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2942-find-words-containing-character) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
