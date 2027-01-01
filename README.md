@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0278-first-bad-version) |
 | [0493-reverse-pairs](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0493-reverse-pairs) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Greedy
@@ -187,4 +188,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
