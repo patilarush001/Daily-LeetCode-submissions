@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0493-reverse-pairs) |
 | [0560-subarray-sum-equals-k](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0645-set-mismatch) |
+| [0704-binary-search](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0704-binary-search) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/2104-sum-of-subarray-ranges) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0278-first-bad-version](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0278-first-bad-version) |
 | [0493-reverse-pairs](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0493-reverse-pairs) |
+| [0704-binary-search](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/0704-binary-search) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/patilarush001/Daily-LeetCode-submissions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Greedy
 |  |
